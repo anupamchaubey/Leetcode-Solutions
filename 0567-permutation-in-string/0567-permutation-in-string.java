@@ -1,25 +1,25 @@
 class Solution {
     public boolean checkInclusion(String s1, String s2) {
-        int[] arr = new int[200];
-
-        for (int i = 0; i < s1.length(); i++) {
-            arr[s1.charAt(i)]--;
+        int[] freq = new int[26];
+        for (char ch : s1.toCharArray()) {
+            freq[ch - 'a']--;
         }
-        int len = 0;
         int l = 0;
         for (int i = 0; i < s2.length(); i++) {
-            char ch = s2.charAt(i);
-            arr[ch]++;
-            if (arr[ch] <= 0)
-                len++;
-            if (len == s1.length())
-                return true;
-            while (i - l + 1 >= s1.length()) {
-                if (arr[s2.charAt(l)] <= 0)
-                    len--;
-                arr[s2.charAt(l)]--;
-                l++;
+            freq[s2.charAt(i) - 'a']++;
+            if (i - l + 1 < s1.length()) {
+                continue;
             }
+            boolean flag = true;
+            for (int x : freq) {
+                if (x != 0) {
+                    flag = false;
+                }
+            }
+            if (flag)
+                return true;
+            freq[s2.charAt(l) - 'a']--;
+            l++;
         }
         return false;
     }
