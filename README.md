@@ -238,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3934-smallest-unique-subarray](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1204,6 +1205,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2574-left-and-right-sum-differences](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Easy/2574-left-and-right-sum-differences/) | Easy |
 | [2845-count-of-interesting-subarrays](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/2845-count-of-interesting-subarrays/) | Medium |
 | [3904-smallest-stable-index-ii](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
