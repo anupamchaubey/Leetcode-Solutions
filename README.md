@@ -218,6 +218,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/3397-maximum-number-of-distinct-elements-after-operations/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3447-assign-elements-to-groups-with-constraints](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3447-assign-elements-to-groups-with-constraints/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Easy/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/3635-earliest-finish-time-for-land-and-water-rides-ii/) | Medium |
@@ -370,6 +371,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3573-best-time-to-buy-and-sell-stock-v](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3573-best-time-to-buy-and-sell-stock-v/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -1021,6 +1023,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2360-longest-cycle-in-a-graph](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Hard/2360-longest-cycle-in-a-graph/) | Hard |
 | [2608-shortest-cycle-in-a-graph](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Hard/2608-shortest-cycle-in-a-graph/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3310-remove-methods-from-project/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1101,6 +1104,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/1930-unique-length-3-palindromic-subsequences/) | Medium |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2869-minimum-operations-to-collect-elements](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Easy/2869-minimum-operations-to-collect-elements/) | Easy |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3877-minimum-removals-to-achieve-target-xor/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Design
@@ -1283,6 +1287,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/0698-partition-to-k-equal-sum-subsets/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Hard/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1314,6 +1319,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Hard/1857-largest-color-value-in-a-directed-graph/) | Hard |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Medium/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2360-longest-cycle-in-a-graph](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/LeetCode/Hard/2360-longest-cycle-in-a-graph/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anupamchaubey/Leetcode-Solutions/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
